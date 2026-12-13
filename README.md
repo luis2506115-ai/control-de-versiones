@@ -1,0 +1,1 @@
+Crea un repositorio en GitHub. Crea una rama llamada feature-nombre. Realiza al menos 2 cambios pequeños (por ejemplo, modificar un archivo README o agregar un archivo nuevo). Realiza commits con mensajes claros.
